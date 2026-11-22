@@ -12,8 +12,15 @@ Four steps, each one feeding the next.
 
 1. **My projects** (any time). Track active projects with an objective, a red, yellow or green status and the next action. Describe a project in your own words and let AI set it up, or fill in a short form. No progress percentages to guess.
 2. **Quick update** (under a minute). Answer four questions: what did you accomplish, what's next, what's blocking you, what help do you need. The board marks tasks done, adds what's next and records blockers. You review every change before it is saved.
-3. **Achievements** (automatic). Finished milestones, completed tasks and wins from your updates, kept by month. Draft the achievements section of your performance review from your own record.
+3. **Achievements** (automatic). Finished milestones, completed tasks, wins from your updates and lessons from milestone retrospectives, kept by month. Draft the achievements section of your performance review from your own record.
 4. **Weekly summary** (end of week). Accomplishments, unfinished work and upcoming priorities, plus an AI brief for your manager, a client or yourself. Copy it as text or as a formatted table.
+
+## Meetings that end in action
+
+- **Meeting brief.** Pick a progress, decision, alignment, brainstorm or retrospective meeting, and the board drafts the agenda from your projects.
+- **Action cards.** Paste your notes and get actions with what will be delivered, one owner, a due date and how you will know it is done. Decisions go to the project's decision log.
+- **Milestone retrospective.** Four questions open when a milestone is done, and the answers become a checklist for next time.
+- **Meeting playbook:** https://wei-wei-hu.github.io/program-management/playbook/
 
 ![The four steps](steps.png)
 
