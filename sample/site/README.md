@@ -23,8 +23,8 @@ A **My team** tab holds the people side of the work:
 - **Team rhythm.** A fixed time for the things you repeat, with a date to review it after a trial week.
 - **1:1 prep.** Their topics first, what you both agreed last time, their open work from the board, and your open questions. Save the commitments for next time.
 - **Feedback.** Situation, behaviour, effect and the change you would like, kept to facts.
-- **Delegation.** Each task can carry what the owner may decide, resources and limits, a check-in date and when to raise it, and copies as a handoff card.
-- **Updates and reviews.** Write a team weekly summary or an executive status update, and draft self, peer or upward reviews from verifiable examples.
+- **Delegation.** Each task can carry what the owner may decide, resources and limits and a check-in date, and copies as a handoff card with its escalation path.
+- **Updates and reviews.** Write a weekly summary for your team, or a status update for your manager or leadership, and draft self, peer or upward reviews from verifiable examples.
 
 ## Meetings that end in action
 
