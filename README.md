@@ -15,10 +15,21 @@ Four steps, each one feeding the next.
 3. **Achievements** (automatic). Finished milestones, completed tasks, wins from your updates and lessons from milestone retrospectives, kept by month. Draft the achievements section of your performance review from your own record.
 4. **Weekly summary** (end of week). Accomplishments, unfinished work and upcoming priorities, plus an AI brief for your manager, a client or yourself. Copy it as text or as a formatted table.
 
+## Lead the team
+
+A **My team** tab holds the people side of the work:
+
+- **Team charter.** Mission, roles, who decides what, how you work and what happens when you disagree. Draft it, then mark it agreed with the team.
+- **Team rhythm.** A fixed time for the things you repeat, with a date to review it after a trial week.
+- **1:1 prep.** Their topics first, what you both agreed last time, their open work from the board, and your open questions. Save the commitments for next time.
+- **Feedback.** Situation, behaviour, effect and the change you would like, kept to facts.
+- **Delegation.** Each task can carry what the owner may decide, resources and limits, a check-in date and when to raise it, and copies as a handoff card.
+- **Updates and reviews.** Write a team weekly summary or an executive status update, and draft self, peer or upward reviews from verifiable examples.
+
 ## Meetings that end in action
 
 - **Meeting brief.** Pick a progress, decision, alignment, brainstorm or retrospective meeting, and the board drafts the agenda from your projects.
-- **Action cards.** Paste your notes and get actions with what will be delivered, one owner, a due date and how you will know it is done. Decisions go to the project's decision log.
+- **Action cards.** Paste your notes and get decisions, actions (what will be delivered, one owner, a due date, how you will know it is done) and items to confirm, then copy a recap to share.
 - **Milestone retrospective.** Four questions open when a milestone is done, and the answers become a checklist for next time.
 - **Meeting playbook:** https://wei-wei-hu.github.io/program-management/playbook/
 
